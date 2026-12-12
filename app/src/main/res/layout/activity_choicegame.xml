@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_1"
+    tools:context=".Choicegame">
+
+    <ImageButton
+        android:id="@+id/back_game"
+        android:layout_width="270dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="30dp"
+        android:background="#00FFFFFF"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/back_game" />
+
+    <ImageView
+        android:id="@+id/text_choice"
+        android:layout_width="320dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="60dp"
+        android:background="#00FFFFFF"
+        android:scaleType="fitXY"
+        android:importantForAccessibility="no"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/choise_game" />
+
+    <ImageButton
+        android:id="@+id/master_game"
+        android:layout_width="270dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="180dp"
+        android:background="#00FFFFFF"
+        android:scaleType="fitXY"
+        android:importantForAccessibility="no"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_choice"
+        app:srcCompat="@drawable/master_game" />
+
+    <ImageButton
+        android:id="@+id/player_game"
+        android:layout_width="270dp"
+        android:layout_height="100dp"
+        android:background="#00FFFFFF"
+        android:scaleType="fitXY"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toTopOf="@+id/back_game"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/master_game"
+        app:layout_constraintVertical_bias="0.271"
+        app:srcCompat="@drawable/player_game" />
+</androidx.constraintlayout.widget.ConstraintLayout>
