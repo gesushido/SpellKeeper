@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SpellKeeper"
+rootProject.name = "DnD"
 include(":app")
- 

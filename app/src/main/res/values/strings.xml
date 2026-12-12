@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">SpellKeeper</string>
+    <string name="app_name">DnD Spell Tracker</string>
+    <string name="app_name1">DnD Spell Tracker</string>
+    <string name="character_name_hint">Имя персонажа</string>
+    <string name="character_name_hint4">Количество персонажей</string>
+    <string name="character_name_hint1">Класс персонажа</string>
+    <string name="character_name_hint2">Уровень</string>
+    <string name="character_name_label">Имя:</string>
+    <string name="character_name_label_ver">1.0</string>
+    <string name="character_name_label2">Класс:</string>
+    <string name="character_name_label3">Начальный уровень:</string>
+    <string name="character_name_label4">Персонаж:</string>
+    <string name="character_name_label5">Имя:</string>
+    <string name="character_name_label6">Класс:</string>
+    <string name="character_name_label7">Уровень:</string>
+    <string name="character_name_text_cast">Ячейки заклинаний</string>
+    <string name="character_name_text_cast1">I:</string>
+    <string name="character_name_text_cast2">II:</string>
+    <string name="character_name_text_cast3">III:</string>
+    <string name="character_name_text_cast4">IV:</string>
+    <string name="character_name_text_cast5">V:</string>
+    <string name="character_name_text_cast6">VI:</string>
+    <string name="character_name_text_cast7">VII:</string>
+    <string name="character_name_text_cast8">VIII:</string>
+    <string name="character_name_text_cast9">IX:</string>
+    <string name="character_name_text_cast_minus">-</string>
 </resources>

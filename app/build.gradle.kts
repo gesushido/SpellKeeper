@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.spellkeeper"
+    namespace = "com.example.dnd"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.spellkeeper"
+        applicationId = "com.example.dnd"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -37,12 +37,7 @@ dependencies {
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
     implementation(libs.material)
-    implementation(libs.room.common)
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
-    // Room
-    implementation("androidx.room:room-runtime:2.8.5")
-    annotationProcessor("androidx.room:room-compiler:2.8.5")
-    implementation("androidx.room:room-ktx:2.8.5")
 }
