@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">DnD Spell Tracker</string>
-    <string name="app_name1">DnD Spell Tracker</string>
+    <string name="app_name">SpellKeeper</string>
+    <string name="app_name1">SpellKeeper</string>
     <string name="character_name_hint">Имя персонажа</string>
     <string name="character_name_hint4">Количество персонажей</string>
     <string name="character_name_hint1">Класс персонажа</string>
