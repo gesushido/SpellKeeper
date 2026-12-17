@@ -1,4 +1,3 @@
-```markdown
 # SpellKeeper
 
 Android-приложение для учёта ячеек заклинаний в Dungeons & Dragons.
